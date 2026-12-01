@@ -1,0 +1,41 @@
+{
+  "01 商品列表 GET /api/items": {
+    "samples": 13576,
+    "avgMs": 40.6,
+    "minMs": 30.0,
+    "p90Ms": 51.0,
+    "p95Ms": 54.0,
+    "p99Ms": 63.0,
+    "maxMs": 71.0,
+    "errorCount": 0,
+    "errorRate": 0.0,
+    "tps": 1133.0,
+    "spanSec": 11.98
+  },
+  "02 商品详情 GET /api/items/{id}": {
+    "samples": 9307,
+    "avgMs": 35.5,
+    "minMs": 30.0,
+    "p90Ms": 39.0,
+    "p95Ms": 41.0,
+    "p99Ms": 47.0,
+    "maxMs": 59.0,
+    "errorCount": 0,
+    "errorRate": 0.0,
+    "tps": 773.8,
+    "spanSec": 12.03
+  },
+  "03 发布商品 POST /api/items": {
+    "samples": 6829,
+    "avgMs": 32.4,
+    "minMs": 30.0,
+    "p90Ms": 34.0,
+    "p95Ms": 35.0,
+    "p99Ms": 36.0,
+    "maxMs": 39.0,
+    "errorCount": 0,
+    "errorRate": 0.0,
+    "tps": 567.8,
+    "spanSec": 12.03
+  }
+}

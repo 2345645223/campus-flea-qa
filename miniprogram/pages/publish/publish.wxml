@@ -1,0 +1,123 @@
+<view class="page" wx:if="{{needLogin}}">
+  <view class="login-panel">
+    <text class="login-icon">🔐</text>
+    <text class="login-title">登录后即可发布闲置</text>
+    <text class="login-sub">登录仅用于展示卖家昵称，不会获取你的手机号</text>
+    <view class="btn-primary login-btn" bindtap="login">微信一键登录</view>
+    <text class="login-tip">也可以先去首页逛逛</text>
+  </view>
+</view>
+
+<view class="page" wx:else>
+  <view class="form-card">
+    <view class="row">
+      <text class="label required">标题</text>
+      <input
+        class="input"
+        value="{{form.title}}"
+        maxlength="30"
+        placeholder="例如：雅思词汇真经 九成新"
+        placeholder-class="placeholder"
+        data-field="title"
+        bindinput="onInput"
+      />
+      <text class="counter">{{form.title.length}}/30</text>
+    </view>
+
+    <view class="row">
+      <text class="label required">价格</text>
+      <input
+        class="input"
+        value="{{form.price}}"
+        type="digit"
+        maxlength="8"
+        placeholder="0.00"
+        placeholder-class="placeholder"
+        data-field="price"
+        bindinput="onInput"
+      />
+      <text class="label sub">原价</text>
+      <input
+        class="input origin"
+        value="{{form.originalPrice}}"
+        type="digit"
+        maxlength="8"
+        placeholder="选填"
+        placeholder-class="placeholder"
+        data-field="originalPrice"
+        bindinput="onInput"
+      />
+    </view>
+
+    <picker mode="selector" range="{{categories}}" range-key="name" value="{{categoryIndex}}" bindchange="onCategoryChange">
+      <view class="row">
+        <text class="label required">分类</text>
+        <text class="picker-value {{categoryIndex > -1 ? '' : 'placeholder'}}">
+          {{categoryIndex > -1 ? categories[categoryIndex].name : '请选择分类'}}
+        </text>
+        <text class="arrow">›</text>
+      </view>
+    </picker>
+
+    <picker mode="selector" range="{{conditions}}" value="{{conditionIndex}}" bindchange="onConditionChange">
+      <view class="row">
+        <text class="label">成色</text>
+        <text class="picker-value">{{conditions[conditionIndex]}}</text>
+        <text class="arrow">›</text>
+      </view>
+    </picker>
+
+    <view class="row">
+      <text class="label">面交点</text>
+      <input
+        class="input"
+        value="{{form.place}}"
+        maxlength="20"
+        placeholder="例如：图书馆一楼大厅（选填）"
+        placeholder-class="placeholder"
+        data-field="place"
+        bindinput="onInput"
+      />
+    </view>
+
+    <view class="row column">
+      <view class="row-head">
+        <text class="label">描述</text>
+        <text class="counter">{{descLength}}/200</text>
+      </view>
+      <textarea
+        class="textarea"
+        value="{{form.desc}}"
+        maxlength="200"
+        placeholder="买多久了、有无瑕疵、能不能小刀……写清楚更容易成交"
+        placeholder-class="placeholder"
+        data-field="desc"
+        bindinput="onInput"
+      ></textarea>
+    </view>
+  </view>
+
+  <view class="form-card">
+    <view class="row-head images-head">
+      <text class="label">图片</text>
+      <text class="counter">{{images.length}}/9</text>
+    </view>
+    <view class="image-grid">
+      <view class="image-item" wx:for="{{images}}" wx:key="*this">
+        <image class="image" src="{{item}}" mode="aspectFill" data-index="{{index}}" bindtap="previewImage"></image>
+        <text class="image-del" data-index="{{index}}" catchtap="deleteImage">✕</text>
+      </view>
+      <view class="image-add" wx:if="{{images.length < 9}}" bindtap="chooseImage">
+        <text class="image-add-icon">＋</text>
+        <text class="image-add-text">添加</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="submit-area">
+    <view class="btn-primary {{submitting ? 'disabled' : ''}}" bindtap="submit">
+      {{submitting ? '发布中…' : '立即发布'}}
+    </view>
+    <text class="submit-tip">发布即表示同意《校园淘社区规范》，请勿发布违禁物品</text>
+  </view>
+</view>

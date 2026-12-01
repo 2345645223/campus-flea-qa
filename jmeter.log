@@ -1,0 +1,1264 @@
+2026-10-31 16:28:16,543 INFO o.a.j.u.JMeterUtils: Setting Locale to zh_CN
+2026-10-31 16:28:16,556 INFO o.a.j.JMeter: Loading user properties from: D:\apache-jmeter-5.6.3\apache-jmeter-5.6.3\bin\user.properties
+2026-10-31 16:28:16,556 INFO o.a.j.JMeter: Loading system properties from: D:\apache-jmeter-5.6.3\apache-jmeter-5.6.3\bin\system.properties
+2026-10-31 16:28:16,557 INFO o.a.j.JMeter: Setting JMeter property: threads=400
+2026-10-31 16:28:16,557 INFO o.a.j.JMeter: Setting JMeter property: duration=8
+2026-10-31 16:28:16,561 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-10-31 16:28:16,561 INFO o.a.j.JMeter: Version 5.6.3
+2026-10-31 16:28:16,561 INFO o.a.j.JMeter: java.version=1.8.0_361
+2026-10-31 16:28:16,561 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2026-10-31 16:28:16,561 INFO o.a.j.JMeter: os.name=Windows 11
+2026-10-31 16:28:16,561 INFO o.a.j.JMeter: os.arch=amd64
+2026-10-31 16:28:16,561 INFO o.a.j.JMeter: os.version=10.0
+2026-10-31 16:28:16,561 INFO o.a.j.JMeter: file.encoding=GBK
+2026-10-31 16:28:16,561 INFO o.a.j.JMeter: java.awt.headless=true
+2026-10-31 16:28:16,561 INFO o.a.j.JMeter: Max memory     =2147483648
+2026-10-31 16:28:16,561 INFO o.a.j.JMeter: Available Processors =20
+2026-10-31 16:28:16,563 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-10-31 16:28:16,564 INFO o.a.j.JMeter: JMeter  Locale=Chinese (China)
+2026-10-31 16:28:16,564 INFO o.a.j.JMeter: JMeterHome=D:\apache-jmeter-5.6.3\apache-jmeter-5.6.3
+2026-10-31 16:28:16,564 INFO o.a.j.JMeter: user.dir  =C:\Users\Lenovo\Documents\deepseek-harness\default-workspace\campus-flea-qa
+2026-10-31 16:28:16,564 INFO o.a.j.JMeter: PWD       =C:\Users\Lenovo\Documents\deepseek-harness\default-workspace\campus-flea-qa
+2026-10-31 16:28:16,566 INFO o.a.j.JMeter: IP: 192.168.109.1 Name: LAPTOP-7UGQN5EN FullName: LAPTOP-7UGQN5EN
+2026-10-31 16:28:16,581 INFO o.a.j.s.FileServer: Default base='C:\Users\Lenovo\Documents\deepseek-harness\default-workspace\campus-flea-qa'
+2026-10-31 16:28:16,582 INFO o.a.j.s.FileServer: Set new base='C:\Users\Lenovo\Documents\deepseek-harness\default-workspace\campus-flea-qa\jmeter'
+2026-10-31 16:28:16,682 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-10-31 16:28:16,694 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-10-31 16:28:16,697 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-10-31 16:28:16,702 INFO o.a.j.s.SaveService: Loading file: jmeter\校园淘-压力测试.jmx
+2026-10-31 16:28:16,752 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-10-31 16:28:16,752 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-10-31 16:28:16,752 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-10-31 16:28:16,752 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-10-31 16:28:16,752 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-10-31 16:28:16,752 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-10-31 16:28:16,958 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-10-31 16:28:16,965 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-10-31 16:28:16,966 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-10-31 16:28:16,966 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-10-31 16:28:16,969 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-10-31 16:28:16,969 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-10-31 16:28:17,144 INFO o.a.j.r.ClassFinder: Will scan jar D:\apache-jmeter-5.6.3\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-perfmon-2.1.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-10-31 16:28:17,151 INFO o.a.j.r.ClassFinder: Will scan jar D:\apache-jmeter-5.6.3\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-graphs-basic-2.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-10-31 16:28:17,154 INFO o.a.j.r.ClassFinder: Will scan jar D:\apache-jmeter-5.6.3\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-casutg-2.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-10-31 16:28:17,163 INFO o.a.j.r.ClassFinder: Will scan jar D:\apache-jmeter-5.6.3\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-ffw-2.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-10-31 16:28:17,166 INFO o.a.j.r.ClassFinder: Will scan jar D:\apache-jmeter-5.6.3\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-fifo-0.2.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-10-31 16:28:17,170 INFO o.a.j.r.ClassFinder: Will scan jar D:\apache-jmeter-5.6.3\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-dummy-0.4.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-10-31 16:28:17,172 INFO o.a.j.r.ClassFinder: Will scan jar D:\apache-jmeter-5.6.3\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-manager-1.10.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-10-31 16:28:17,274 INFO o.a.j.r.ClassFinder: Will scan jar D:\apache-jmeter-5.6.3\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-tst-2.6.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-10-31 16:28:17,277 INFO o.a.j.r.ClassFinder: Will scan jar D:\apache-jmeter-5.6.3\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-functions-2.2.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-10-31 16:28:17,298 INFO o.a.j.JMeter: 正在运行的测试 (1793435297298)
+2026-10-31 16:28:17,343 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : 阶梯加压：商品列表
+2026-10-31 16:28:17,343 INFO o.a.j.e.StandardJMeterEngine: Starting 400 threads for group 阶梯加压：商品列表.
+2026-10-31 16:28:17,343 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-10-31 16:28:17,343 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=400 ramp-up=5 delayedStart=false
+2026-10-31 16:28:17,350 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-1
+2026-10-31 16:28:17,357 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-2
+2026-10-31 16:28:17,370 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = LAPTOP-7UGQN5EN
+2026-10-31 16:28:17,371 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-3
+2026-10-31 16:28:17,378 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-10-31 16:28:17,380 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-10-31 16:28:17,381 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-10-31 16:28:17,381 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-10-31 16:28:17,381 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-10-31 16:28:17,384 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-4
+2026-10-31 16:28:17,395 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-5
+2026-10-31 16:28:17,409 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-6
+2026-10-31 16:28:17,423 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-7
+2026-10-31 16:28:17,424 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-10-31 16:28:17,424 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-10-31 16:28:17,435 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-8
+2026-10-31 16:28:17,448 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-9
+2026-10-31 16:28:17,461 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-10
+2026-10-31 16:28:17,475 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-11
+2026-10-31 16:28:17,488 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-12
+2026-10-31 16:28:17,500 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-13
+2026-10-31 16:28:17,513 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-14
+2026-10-31 16:28:17,527 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-15
+2026-10-31 16:28:17,540 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-16
+2026-10-31 16:28:17,553 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-17
+2026-10-31 16:28:17,564 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-18
+2026-10-31 16:28:17,577 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-19
+2026-10-31 16:28:17,592 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-20
+2026-10-31 16:28:17,605 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-21
+2026-10-31 16:28:17,618 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-22
+2026-10-31 16:28:17,631 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-23
+2026-10-31 16:28:17,643 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-24
+2026-10-31 16:28:17,656 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-25
+2026-10-31 16:28:17,669 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-26
+2026-10-31 16:28:17,682 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-27
+2026-10-31 16:28:17,695 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-28
+2026-10-31 16:28:17,709 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-29
+2026-10-31 16:28:17,722 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-30
+2026-10-31 16:28:17,734 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-31
+2026-10-31 16:28:17,747 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-32
+2026-10-31 16:28:17,760 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-33
+2026-10-31 16:28:17,773 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-34
+2026-10-31 16:28:17,786 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-35
+2026-10-31 16:28:17,801 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-36
+2026-10-31 16:28:17,811 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-37
+2026-10-31 16:28:17,824 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-38
+2026-10-31 16:28:17,838 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-39
+2026-10-31 16:28:17,850 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-40
+2026-10-31 16:28:17,865 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-41
+2026-10-31 16:28:17,877 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-42
+2026-10-31 16:28:17,889 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-43
+2026-10-31 16:28:17,903 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-44
+2026-10-31 16:28:17,915 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-45
+2026-10-31 16:28:17,930 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-46
+2026-10-31 16:28:17,943 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-47
+2026-10-31 16:28:17,956 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-48
+2026-10-31 16:28:17,969 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-49
+2026-10-31 16:28:17,982 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-50
+2026-10-31 16:28:17,995 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-51
+2026-10-31 16:28:18,008 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-52
+2026-10-31 16:28:18,021 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-53
+2026-10-31 16:28:18,033 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-54
+2026-10-31 16:28:18,045 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-55
+2026-10-31 16:28:18,059 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-56
+2026-10-31 16:28:18,072 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-57
+2026-10-31 16:28:18,085 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-58
+2026-10-31 16:28:18,097 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-59
+2026-10-31 16:28:18,112 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-60
+2026-10-31 16:28:18,126 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-61
+2026-10-31 16:28:18,138 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-62
+2026-10-31 16:28:18,150 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-63
+2026-10-31 16:28:18,162 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-64
+2026-10-31 16:28:18,175 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-65
+2026-10-31 16:28:18,190 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-66
+2026-10-31 16:28:18,202 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-67
+2026-10-31 16:28:18,214 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-68
+2026-10-31 16:28:18,229 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-69
+2026-10-31 16:28:18,241 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-70
+2026-10-31 16:28:18,255 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-71
+2026-10-31 16:28:18,267 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-72
+2026-10-31 16:28:18,280 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-73
+2026-10-31 16:28:18,293 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-74
+2026-10-31 16:28:18,307 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-75
+2026-10-31 16:28:18,319 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-76
+2026-10-31 16:28:18,332 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-77
+2026-10-31 16:28:18,345 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-78
+2026-10-31 16:28:18,359 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-79
+2026-10-31 16:28:18,370 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-80
+2026-10-31 16:28:18,383 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-81
+2026-10-31 16:28:18,397 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-82
+2026-10-31 16:28:18,410 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-83
+2026-10-31 16:28:18,423 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-84
+2026-10-31 16:28:18,435 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-85
+2026-10-31 16:28:18,450 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-86
+2026-10-31 16:28:18,461 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-87
+2026-10-31 16:28:18,476 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-88
+2026-10-31 16:28:18,488 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-89
+2026-10-31 16:28:18,501 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-90
+2026-10-31 16:28:18,513 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-91
+2026-10-31 16:28:18,526 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-92
+2026-10-31 16:28:18,539 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-93
+2026-10-31 16:28:18,553 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-94
+2026-10-31 16:28:18,567 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-95
+2026-10-31 16:28:18,580 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-96
+2026-10-31 16:28:18,593 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-97
+2026-10-31 16:28:18,604 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-98
+2026-10-31 16:28:18,617 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-99
+2026-10-31 16:28:18,630 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-100
+2026-10-31 16:28:18,643 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-101
+2026-10-31 16:28:18,657 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-102
+2026-10-31 16:28:18,670 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-103
+2026-10-31 16:28:18,684 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-104
+2026-10-31 16:28:18,695 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-105
+2026-10-31 16:28:18,708 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-106
+2026-10-31 16:28:18,722 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-107
+2026-10-31 16:28:18,736 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-108
+2026-10-31 16:28:18,748 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-109
+2026-10-31 16:28:18,761 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-110
+2026-10-31 16:28:18,775 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-111
+2026-10-31 16:28:18,787 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-112
+2026-10-31 16:28:18,801 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-113
+2026-10-31 16:28:18,813 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-114
+2026-10-31 16:28:18,827 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-115
+2026-10-31 16:28:18,840 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-116
+2026-10-31 16:28:18,853 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-117
+2026-10-31 16:28:18,864 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-118
+2026-10-31 16:28:18,878 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-119
+2026-10-31 16:28:18,891 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-120
+2026-10-31 16:28:18,903 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-121
+2026-10-31 16:28:18,917 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-122
+2026-10-31 16:28:18,930 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-123
+2026-10-31 16:28:18,943 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-124
+2026-10-31 16:28:18,956 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-125
+2026-10-31 16:28:18,969 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-126
+2026-10-31 16:28:18,981 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-127
+2026-10-31 16:28:18,995 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-128
+2026-10-31 16:28:19,008 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-129
+2026-10-31 16:28:19,022 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-130
+2026-10-31 16:28:19,035 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-131
+2026-10-31 16:28:19,047 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-132
+2026-10-31 16:28:19,060 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-133
+2026-10-31 16:28:19,073 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-134
+2026-10-31 16:28:19,085 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-135
+2026-10-31 16:28:19,099 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-136
+2026-10-31 16:28:19,112 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-137
+2026-10-31 16:28:19,124 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-138
+2026-10-31 16:28:19,138 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-139
+2026-10-31 16:28:19,152 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-140
+2026-10-31 16:28:19,164 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-141
+2026-10-31 16:28:19,176 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-142
+2026-10-31 16:28:19,189 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-143
+2026-10-31 16:28:19,202 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-144
+2026-10-31 16:28:19,216 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-145
+2026-10-31 16:28:19,230 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-146
+2026-10-31 16:28:19,242 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-147
+2026-10-31 16:28:19,255 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-148
+2026-10-31 16:28:19,268 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-149
+2026-10-31 16:28:19,281 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-150
+2026-10-31 16:28:19,294 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-151
+2026-10-31 16:28:19,307 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-152
+2026-10-31 16:28:19,320 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-153
+2026-10-31 16:28:19,333 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-154
+2026-10-31 16:28:19,349 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-155
+2026-10-31 16:28:19,359 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-156
+2026-10-31 16:28:19,371 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-157
+2026-10-31 16:28:19,385 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-158
+2026-10-31 16:28:19,397 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-159
+2026-10-31 16:28:19,412 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-160
+2026-10-31 16:28:19,425 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-161
+2026-10-31 16:28:19,437 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-162
+2026-10-31 16:28:19,449 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-163
+2026-10-31 16:28:19,463 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-164
+2026-10-31 16:28:19,476 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-165
+2026-10-31 16:28:19,490 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-166
+2026-10-31 16:28:19,502 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-167
+2026-10-31 16:28:19,514 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-168
+2026-10-31 16:28:19,528 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-169
+2026-10-31 16:28:19,541 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-170
+2026-10-31 16:28:19,553 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-171
+2026-10-31 16:28:19,566 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-172
+2026-10-31 16:28:19,581 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-173
+2026-10-31 16:28:19,593 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-174
+2026-10-31 16:28:19,605 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-175
+2026-10-31 16:28:19,618 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-176
+2026-10-31 16:28:19,632 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-177
+2026-10-31 16:28:19,644 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-178
+2026-10-31 16:28:19,659 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-179
+2026-10-31 16:28:19,672 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-180
+2026-10-31 16:28:19,685 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-181
+2026-10-31 16:28:19,697 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-182
+2026-10-31 16:28:19,710 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-183
+2026-10-31 16:28:19,722 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-184
+2026-10-31 16:28:19,736 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-185
+2026-10-31 16:28:19,749 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-186
+2026-10-31 16:28:19,762 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-187
+2026-10-31 16:28:19,775 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-188
+2026-10-31 16:28:19,788 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-189
+2026-10-31 16:28:19,800 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-190
+2026-10-31 16:28:19,814 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-191
+2026-10-31 16:28:19,826 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-192
+2026-10-31 16:28:19,841 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-193
+2026-10-31 16:28:19,854 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-194
+2026-10-31 16:28:19,866 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-195
+2026-10-31 16:28:19,879 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-196
+2026-10-31 16:28:19,892 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-197
+2026-10-31 16:28:19,906 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-198
+2026-10-31 16:28:19,919 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-199
+2026-10-31 16:28:19,932 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-200
+2026-10-31 16:28:19,944 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-201
+2026-10-31 16:28:19,957 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-202
+2026-10-31 16:28:19,970 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-203
+2026-10-31 16:28:19,983 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-204
+2026-10-31 16:28:19,996 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-205
+2026-10-31 16:28:20,009 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-206
+2026-10-31 16:28:20,022 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-207
+2026-10-31 16:28:20,036 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-208
+2026-10-31 16:28:20,049 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-209
+2026-10-31 16:28:20,060 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-210
+2026-10-31 16:28:20,074 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-211
+2026-10-31 16:28:20,087 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-212
+2026-10-31 16:28:20,100 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-213
+2026-10-31 16:28:20,113 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-214
+2026-10-31 16:28:20,126 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-215
+2026-10-31 16:28:20,139 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-216
+2026-10-31 16:28:20,151 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-217
+2026-10-31 16:28:20,165 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-218
+2026-10-31 16:28:20,179 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-219
+2026-10-31 16:28:20,190 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-220
+2026-10-31 16:28:20,203 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-221
+2026-10-31 16:28:20,216 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-222
+2026-10-31 16:28:20,229 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-223
+2026-10-31 16:28:20,243 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-224
+2026-10-31 16:28:20,255 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-225
+2026-10-31 16:28:20,268 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-226
+2026-10-31 16:28:20,282 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-227
+2026-10-31 16:28:20,294 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-228
+2026-10-31 16:28:20,308 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-229
+2026-10-31 16:28:20,321 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-230
+2026-10-31 16:28:20,334 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-231
+2026-10-31 16:28:20,346 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-232
+2026-10-31 16:28:20,360 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-233
+2026-10-31 16:28:20,373 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-234
+2026-10-31 16:28:20,386 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-235
+2026-10-31 16:28:20,398 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-236
+2026-10-31 16:28:20,411 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-237
+2026-10-31 16:28:20,424 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-238
+2026-10-31 16:28:20,438 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-239
+2026-10-31 16:28:20,451 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-240
+2026-10-31 16:28:20,464 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-241
+2026-10-31 16:28:20,476 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-242
+2026-10-31 16:28:20,490 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-243
+2026-10-31 16:28:20,502 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-244
+2026-10-31 16:28:20,518 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-245
+2026-10-31 16:28:20,530 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-246
+2026-10-31 16:28:20,541 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-247
+2026-10-31 16:28:20,555 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-248
+2026-10-31 16:28:20,568 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-249
+2026-10-31 16:28:20,582 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-250
+2026-10-31 16:28:20,594 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-251
+2026-10-31 16:28:20,606 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-252
+2026-10-31 16:28:20,619 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-253
+2026-10-31 16:28:20,634 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-254
+2026-10-31 16:28:20,647 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-255
+2026-10-31 16:28:20,659 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-256
+2026-10-31 16:28:20,672 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-257
+2026-10-31 16:28:20,685 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-258
+2026-10-31 16:28:20,697 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-259
+2026-10-31 16:28:20,712 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-260
+2026-10-31 16:28:20,725 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-261
+2026-10-31 16:28:20,737 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-262
+2026-10-31 16:28:20,750 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-263
+2026-10-31 16:28:20,763 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-264
+2026-10-31 16:28:20,776 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-265
+2026-10-31 16:28:20,789 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-266
+2026-10-31 16:28:20,802 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-267
+2026-10-31 16:28:20,817 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-268
+2026-10-31 16:28:20,828 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-269
+2026-10-31 16:28:20,841 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-270
+2026-10-31 16:28:20,854 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-271
+2026-10-31 16:28:20,867 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-272
+2026-10-31 16:28:20,881 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-273
+2026-10-31 16:28:20,895 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-274
+2026-10-31 16:28:20,907 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-275
+2026-10-31 16:28:20,919 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-276
+2026-10-31 16:28:20,932 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-277
+2026-10-31 16:28:20,948 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-278
+2026-10-31 16:28:20,959 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-279
+2026-10-31 16:28:20,971 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-280
+2026-10-31 16:28:20,984 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-281
+2026-10-31 16:28:20,997 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-282
+2026-10-31 16:28:21,010 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-283
+2026-10-31 16:28:21,027 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-284
+2026-10-31 16:28:21,040 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-285
+2026-10-31 16:28:21,049 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-286
+2026-10-31 16:28:21,061 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-287
+2026-10-31 16:28:21,074 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-288
+2026-10-31 16:28:21,087 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-289
+2026-10-31 16:28:21,102 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-290
+2026-10-31 16:28:21,114 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-291
+2026-10-31 16:28:21,126 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-292
+2026-10-31 16:28:21,140 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-293
+2026-10-31 16:28:21,153 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-294
+2026-10-31 16:28:21,166 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-295
+2026-10-31 16:28:21,179 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-296
+2026-10-31 16:28:21,192 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-297
+2026-10-31 16:28:21,206 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-298
+2026-10-31 16:28:21,218 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-299
+2026-10-31 16:28:21,232 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-300
+2026-10-31 16:28:21,245 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-301
+2026-10-31 16:28:21,256 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-302
+2026-10-31 16:28:21,270 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-303
+2026-10-31 16:28:21,283 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-304
+2026-10-31 16:28:21,296 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-305
+2026-10-31 16:28:21,309 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-306
+2026-10-31 16:28:21,322 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-307
+2026-10-31 16:28:21,335 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-308
+2026-10-31 16:28:21,348 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-309
+2026-10-31 16:28:21,361 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-310
+2026-10-31 16:28:21,374 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-311
+2026-10-31 16:28:21,387 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-312
+2026-10-31 16:28:21,400 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-313
+2026-10-31 16:28:21,413 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-314
+2026-10-31 16:28:21,425 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-315
+2026-10-31 16:28:21,438 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-316
+2026-10-31 16:28:21,452 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-317
+2026-10-31 16:28:21,465 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-318
+2026-10-31 16:28:21,478 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-319
+2026-10-31 16:28:21,490 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-320
+2026-10-31 16:28:21,503 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-321
+2026-10-31 16:28:21,517 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-322
+2026-10-31 16:28:21,530 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-323
+2026-10-31 16:28:21,542 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-324
+2026-10-31 16:28:21,555 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-325
+2026-10-31 16:28:21,568 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-326
+2026-10-31 16:28:21,583 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-327
+2026-10-31 16:28:21,596 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-328
+2026-10-31 16:28:21,607 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-329
+2026-10-31 16:28:21,621 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-330
+2026-10-31 16:28:21,635 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-331
+2026-10-31 16:28:21,647 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-332
+2026-10-31 16:28:21,660 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-333
+2026-10-31 16:28:21,673 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-334
+2026-10-31 16:28:21,685 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-335
+2026-10-31 16:28:21,698 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-336
+2026-10-31 16:28:21,712 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-337
+2026-10-31 16:28:21,725 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-338
+2026-10-31 16:28:21,737 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-339
+2026-10-31 16:28:21,751 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-340
+2026-10-31 16:28:21,763 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-341
+2026-10-31 16:28:21,776 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-342
+2026-10-31 16:28:21,789 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-343
+2026-10-31 16:28:21,803 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-344
+2026-10-31 16:28:21,816 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-345
+2026-10-31 16:28:21,829 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-346
+2026-10-31 16:28:21,842 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-347
+2026-10-31 16:28:21,854 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-348
+2026-10-31 16:28:21,868 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-349
+2026-10-31 16:28:21,881 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-350
+2026-10-31 16:28:21,894 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-351
+2026-10-31 16:28:21,907 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-352
+2026-10-31 16:28:21,920 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-353
+2026-10-31 16:28:21,933 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-354
+2026-10-31 16:28:21,945 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-355
+2026-10-31 16:28:21,958 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-356
+2026-10-31 16:28:21,971 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-357
+2026-10-31 16:28:21,986 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-358
+2026-10-31 16:28:21,998 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-359
+2026-10-31 16:28:22,010 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-360
+2026-10-31 16:28:22,023 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-361
+2026-10-31 16:28:22,037 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-362
+2026-10-31 16:28:22,053 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-363
+2026-10-31 16:28:22,062 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-364
+2026-10-31 16:28:22,076 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-365
+2026-10-31 16:28:22,089 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-366
+2026-10-31 16:28:22,103 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-367
+2026-10-31 16:28:22,114 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-368
+2026-10-31 16:28:22,127 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-369
+2026-10-31 16:28:22,140 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-370
+2026-10-31 16:28:22,154 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-371
+2026-10-31 16:28:22,167 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-372
+2026-10-31 16:28:22,179 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-373
+2026-10-31 16:28:22,193 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-374
+2026-10-31 16:28:22,206 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-375
+2026-10-31 16:28:22,219 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-376
+2026-10-31 16:28:22,231 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-377
+2026-10-31 16:28:22,244 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-378
+2026-10-31 16:28:22,257 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-379
+2026-10-31 16:28:22,272 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-380
+2026-10-31 16:28:22,285 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-381
+2026-10-31 16:28:22,298 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-382
+2026-10-31 16:28:22,311 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-383
+2026-10-31 16:28:22,323 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-384
+2026-10-31 16:28:22,336 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-385
+2026-10-31 16:28:22,349 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-386
+2026-10-31 16:28:22,362 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-387
+2026-10-31 16:28:22,376 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-388
+2026-10-31 16:28:22,388 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-389
+2026-10-31 16:28:22,401 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-390
+2026-10-31 16:28:22,414 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-391
+2026-10-31 16:28:22,426 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-392
+2026-10-31 16:28:22,440 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-393
+2026-10-31 16:28:22,452 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-394
+2026-10-31 16:28:22,465 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-395
+2026-10-31 16:28:22,478 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-396
+2026-10-31 16:28:22,491 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-397
+2026-10-31 16:28:22,506 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-398
+2026-10-31 16:28:22,518 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-399
+2026-10-31 16:28:22,531 INFO o.a.j.t.JMeterThread: Thread started: 阶梯加压：商品列表 1-400
+2026-10-31 16:28:25,359 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-36
+2026-10-31 16:28:25,359 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-31
+2026-10-31 16:28:25,359 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-31
+2026-10-31 16:28:25,359 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-36
+2026-10-31 16:28:25,359 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-38
+2026-10-31 16:28:25,359 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-38
+2026-10-31 16:28:25,360 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-14
+2026-10-31 16:28:25,360 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-14
+2026-10-31 16:28:25,360 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-17
+2026-10-31 16:28:25,360 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-21
+2026-10-31 16:28:25,360 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-17
+2026-10-31 16:28:25,360 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-21
+2026-10-31 16:28:25,360 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-6
+2026-10-31 16:28:25,360 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-6
+2026-10-31 16:28:25,360 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-30
+2026-10-31 16:28:25,360 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-30
+2026-10-31 16:28:25,361 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-4
+2026-10-31 16:28:25,361 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-4
+2026-10-31 16:28:25,361 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-51
+2026-10-31 16:28:25,361 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-51
+2026-10-31 16:28:25,365 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-42
+2026-10-31 16:28:25,365 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-54
+2026-10-31 16:28:25,365 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-42
+2026-10-31 16:28:25,365 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-54
+2026-10-31 16:28:25,365 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-32
+2026-10-31 16:28:25,365 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-32
+2026-10-31 16:28:25,365 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-56
+2026-10-31 16:28:25,365 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-44
+2026-10-31 16:28:25,365 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-56
+2026-10-31 16:28:25,365 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-9
+2026-10-31 16:28:25,365 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-44
+2026-10-31 16:28:25,365 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-41
+2026-10-31 16:28:25,365 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-9
+2026-10-31 16:28:25,365 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-41
+2026-10-31 16:28:25,365 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-61
+2026-10-31 16:28:25,365 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-61
+2026-10-31 16:28:25,366 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-49
+2026-10-31 16:28:25,366 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-49
+2026-10-31 16:28:25,366 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-59
+2026-10-31 16:28:25,366 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-59
+2026-10-31 16:28:25,366 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-27
+2026-10-31 16:28:25,366 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-27
+2026-10-31 16:28:25,366 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-7
+2026-10-31 16:28:25,366 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-7
+2026-10-31 16:28:25,367 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-39
+2026-10-31 16:28:25,367 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-39
+2026-10-31 16:28:25,367 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-12
+2026-10-31 16:28:25,367 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-34
+2026-10-31 16:28:25,367 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-12
+2026-10-31 16:28:25,367 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-46
+2026-10-31 16:28:25,367 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-34
+2026-10-31 16:28:25,367 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-3
+2026-10-31 16:28:25,367 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-22
+2026-10-31 16:28:25,367 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-46
+2026-10-31 16:28:25,367 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-22
+2026-10-31 16:28:25,367 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-3
+2026-10-31 16:28:25,368 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-53
+2026-10-31 16:28:25,368 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-40
+2026-10-31 16:28:25,368 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-53
+2026-10-31 16:28:25,368 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-40
+2026-10-31 16:28:25,368 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-66
+2026-10-31 16:28:25,368 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-16
+2026-10-31 16:28:25,368 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-66
+2026-10-31 16:28:25,368 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-16
+2026-10-31 16:28:25,370 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-15
+2026-10-31 16:28:25,370 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-15
+2026-10-31 16:28:25,370 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-78
+2026-10-31 16:28:25,370 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-78
+2026-10-31 16:28:25,370 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-1
+2026-10-31 16:28:25,370 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-1
+2026-10-31 16:28:25,371 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-11
+2026-10-31 16:28:25,371 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-11
+2026-10-31 16:28:25,372 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-29
+2026-10-31 16:28:25,372 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-29
+2026-10-31 16:28:25,372 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-48
+2026-10-31 16:28:25,372 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-48
+2026-10-31 16:28:25,372 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-35
+2026-10-31 16:28:25,372 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-35
+2026-10-31 16:28:25,378 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-124
+2026-10-31 16:28:25,378 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-124
+2026-10-31 16:28:25,378 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-43
+2026-10-31 16:28:25,378 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-112
+2026-10-31 16:28:25,378 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-43
+2026-10-31 16:28:25,378 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-112
+2026-10-31 16:28:25,378 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-93
+2026-10-31 16:28:25,378 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-93
+2026-10-31 16:28:25,378 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-58
+2026-10-31 16:28:25,378 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-58
+2026-10-31 16:28:25,379 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-63
+2026-10-31 16:28:25,379 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-63
+2026-10-31 16:28:25,379 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-73
+2026-10-31 16:28:25,379 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-73
+2026-10-31 16:28:25,379 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-19
+2026-10-31 16:28:25,379 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-19
+2026-10-31 16:28:25,379 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-2
+2026-10-31 16:28:25,379 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-2
+2026-10-31 16:28:25,379 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-119
+2026-10-31 16:28:25,379 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-119
+2026-10-31 16:28:25,379 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-139
+2026-10-31 16:28:25,379 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-139
+2026-10-31 16:28:25,381 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-152
+2026-10-31 16:28:25,381 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-152
+2026-10-31 16:28:25,381 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-121
+2026-10-31 16:28:25,381 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-128
+2026-10-31 16:28:25,381 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-121
+2026-10-31 16:28:25,381 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-132
+2026-10-31 16:28:25,381 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-128
+2026-10-31 16:28:25,381 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-132
+2026-10-31 16:28:25,381 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-127
+2026-10-31 16:28:25,381 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-127
+2026-10-31 16:28:25,381 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-153
+2026-10-31 16:28:25,381 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-136
+2026-10-31 16:28:25,381 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-136
+2026-10-31 16:28:25,381 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-153
+2026-10-31 16:28:25,382 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-105
+2026-10-31 16:28:25,382 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-105
+2026-10-31 16:28:25,382 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-103
+2026-10-31 16:28:25,382 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-103
+2026-10-31 16:28:25,382 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-5
+2026-10-31 16:28:25,382 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-5
+2026-10-31 16:28:25,382 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-23
+2026-10-31 16:28:25,382 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-23
+2026-10-31 16:28:25,382 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-138
+2026-10-31 16:28:25,382 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-138
+2026-10-31 16:28:25,383 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-115
+2026-10-31 16:28:25,383 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-115
+2026-10-31 16:28:25,383 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-90
+2026-10-31 16:28:25,383 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-90
+2026-10-31 16:28:25,384 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-8
+2026-10-31 16:28:25,384 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-8
+2026-10-31 16:28:25,384 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-37
+2026-10-31 16:28:25,384 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-37
+2026-10-31 16:28:25,384 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-26
+2026-10-31 16:28:25,384 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-26
+2026-10-31 16:28:25,384 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-24
+2026-10-31 16:28:25,384 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-24
+2026-10-31 16:28:25,384 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-10
+2026-10-31 16:28:25,384 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-10
+2026-10-31 16:28:25,384 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-68
+2026-10-31 16:28:25,384 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-68
+2026-10-31 16:28:25,385 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-160
+2026-10-31 16:28:25,385 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-160
+2026-10-31 16:28:25,385 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-95
+2026-10-31 16:28:25,385 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-137
+2026-10-31 16:28:25,385 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-95
+2026-10-31 16:28:25,385 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-137
+2026-10-31 16:28:25,385 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-88
+2026-10-31 16:28:25,385 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-88
+2026-10-31 16:28:25,385 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-165
+2026-10-31 16:28:25,385 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-165
+2026-10-31 16:28:25,385 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-74
+2026-10-31 16:28:25,385 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-74
+2026-10-31 16:28:25,385 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-72
+2026-10-31 16:28:25,385 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-72
+2026-10-31 16:28:25,385 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-85
+2026-10-31 16:28:25,385 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-85
+2026-10-31 16:28:25,386 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-163
+2026-10-31 16:28:25,386 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-163
+2026-10-31 16:28:25,386 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-170
+2026-10-31 16:28:25,386 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-170
+2026-10-31 16:28:25,386 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-20
+2026-10-31 16:28:25,386 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-20
+2026-10-31 16:28:25,386 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-76
+2026-10-31 16:28:25,386 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-76
+2026-10-31 16:28:25,386 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-79
+2026-10-31 16:28:25,386 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-79
+2026-10-31 16:28:25,386 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-91
+2026-10-31 16:28:25,387 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-91
+2026-10-31 16:28:25,387 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-13
+2026-10-31 16:28:25,387 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-13
+2026-10-31 16:28:25,387 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-96
+2026-10-31 16:28:25,387 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-96
+2026-10-31 16:28:25,387 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-28
+2026-10-31 16:28:25,387 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-28
+2026-10-31 16:28:25,387 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-52
+2026-10-31 16:28:25,387 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-52
+2026-10-31 16:28:25,387 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-62
+2026-10-31 16:28:25,387 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-55
+2026-10-31 16:28:25,387 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-62
+2026-10-31 16:28:25,387 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-55
+2026-10-31 16:28:25,388 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-69
+2026-10-31 16:28:25,388 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-69
+2026-10-31 16:28:25,388 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-33
+2026-10-31 16:28:25,388 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-33
+2026-10-31 16:28:25,388 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-18
+2026-10-31 16:28:25,388 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-18
+2026-10-31 16:28:25,388 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-189
+2026-10-31 16:28:25,388 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-189
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-198
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-135
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-184
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-198
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-184
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-135
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-86
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-86
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-60
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-60
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-101
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-108
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-101
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-108
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-67
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-65
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-65
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-67
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-70
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-70
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-215
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-215
+2026-10-31 16:28:25,393 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-47
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-47
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-172
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-169
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-113
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-172
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-113
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-169
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-45
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-45
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-25
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-225
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-25
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-225
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-57
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-57
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-80
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-151
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-80
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-106
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-151
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-106
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-199
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-199
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-235
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-235
+2026-10-31 16:28:25,395 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-77
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-77
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-179
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-179
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-94
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-161
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-230
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-161
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-166
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-94
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-166
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-230
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-197
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-194
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-197
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-118
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-126
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-116
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-118
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-116
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-194
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-174
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-126
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-174
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-131
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-131
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-97
+2026-10-31 16:28:25,396 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-97
+2026-10-31 16:28:25,397 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-202
+2026-10-31 16:28:25,397 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-202
+2026-10-31 16:28:25,397 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-111
+2026-10-31 16:28:25,397 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-111
+2026-10-31 16:28:25,397 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-84
+2026-10-31 16:28:25,397 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-84
+2026-10-31 16:28:25,397 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-223
+2026-10-31 16:28:25,397 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-223
+2026-10-31 16:28:25,397 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-164
+2026-10-31 16:28:25,397 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-109
+2026-10-31 16:28:25,397 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-164
+2026-10-31 16:28:25,397 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-228
+2026-10-31 16:28:25,397 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-109
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-228
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-187
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-187
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-114
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-233
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-114
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-233
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-87
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-87
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-238
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-238
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-142
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-243
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-142
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-243
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-218
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-218
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-210
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-210
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-104
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-104
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-146
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-146
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-75
+2026-10-31 16:28:25,398 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-75
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-192
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-192
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-177
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-177
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-89
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-89
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-129
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-159
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-99
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-159
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-129
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-190
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-99
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-190
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-154
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-154
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-175
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-149
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-175
+2026-10-31 16:28:25,400 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-149
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-144
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-144
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-92
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-92
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-50
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-141
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-50
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-141
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-242
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-242
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-234
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-267
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-148
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-213
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-234
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-267
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-148
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-213
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-255
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-245
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-176
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-255
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-245
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-204
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-176
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-204
+2026-10-31 16:28:25,401 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-227
+2026-10-31 16:28:25,402 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-227
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-268
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-268
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-191
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-237
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-191
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-203
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-237
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-64
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-203
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-64
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-102
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-110
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-207
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-102
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-178
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-82
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-279
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-110
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-178
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-207
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-276
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-276
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-82
+2026-10-31 16:28:25,406 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-279
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-281
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-281
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-171
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-150
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-171
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-150
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-211
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-211
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-274
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-274
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-123
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-282
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-240
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-123
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-282
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-240
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-258
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-258
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-158
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-158
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-155
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-155
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-246
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-254
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-246
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-254
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-71
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-214
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-133
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-71
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-214
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-133
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-257
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-257
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-193
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-125
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-125
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-193
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-145
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-145
+2026-10-31 16:28:25,407 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-107
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-107
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-216
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-216
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-140
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-83
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-232
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-140
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-83
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-273
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-232
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-222
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-222
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-273
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-229
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-229
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-253
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-278
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-253
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-278
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-260
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-260
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-217
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-217
+2026-10-31 16:28:25,408 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-183
+2026-10-31 16:28:25,409 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-183
+2026-10-31 16:28:25,409 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-206
+2026-10-31 16:28:25,409 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-206
+2026-10-31 16:28:25,409 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-208
+2026-10-31 16:28:25,409 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-208
+2026-10-31 16:28:25,409 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-265
+2026-10-31 16:28:25,409 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-265
+2026-10-31 16:28:25,409 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-248
+2026-10-31 16:28:25,409 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-248
+2026-10-31 16:28:25,409 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-81
+2026-10-31 16:28:25,409 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-81
+2026-10-31 16:28:25,409 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-196
+2026-10-31 16:28:25,409 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-196
+2026-10-31 16:28:25,409 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-143
+2026-10-31 16:28:25,409 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-168
+2026-10-31 16:28:25,409 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-143
+2026-10-31 16:28:25,409 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-168
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-263
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-263
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-98
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-98
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-299
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-299
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-100
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-224
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-100
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-293
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-241
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-224
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-293
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-120
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-241
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-275
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-117
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-120
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-117
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-275
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-130
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-122
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-130
+2026-10-31 16:28:25,410 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-122
+2026-10-31 16:28:25,419 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-236
+2026-10-31 16:28:25,419 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-236
+2026-10-31 16:28:25,419 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-301
+2026-10-31 16:28:25,419 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-162
+2026-10-31 16:28:25,419 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-306
+2026-10-31 16:28:25,419 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-359
+2026-10-31 16:28:25,419 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-301
+2026-10-31 16:28:25,419 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-359
+2026-10-31 16:28:25,419 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-333
+2026-10-31 16:28:25,419 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-306
+2026-10-31 16:28:25,419 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-221
+2026-10-31 16:28:25,419 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-338
+2026-10-31 16:28:25,419 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-221
+2026-10-31 16:28:25,419 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-162
+2026-10-31 16:28:25,419 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-314
+2026-10-31 16:28:25,419 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-362
+2026-10-31 16:28:25,420 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-333
+2026-10-31 16:28:25,420 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-338
+2026-10-31 16:28:25,420 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-362
+2026-10-31 16:28:25,420 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-314
+2026-10-31 16:28:25,420 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-226
+2026-10-31 16:28:25,420 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-134
+2026-10-31 16:28:25,420 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-250
+2026-10-31 16:28:25,420 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-134
+2026-10-31 16:28:25,420 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-226
+2026-10-31 16:28:25,420 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-250
+2026-10-31 16:28:25,420 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-270
+2026-10-31 16:28:25,420 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-157
+2026-10-31 16:28:25,420 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-270
+2026-10-31 16:28:25,420 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-157
+2026-10-31 16:28:25,420 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-167
+2026-10-31 16:28:25,420 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-167
+2026-10-31 16:28:25,420 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-348
+2026-10-31 16:28:25,421 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-348
+2026-10-31 16:28:25,421 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-287
+2026-10-31 16:28:25,421 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-182
+2026-10-31 16:28:25,421 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-205
+2026-10-31 16:28:25,421 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-182
+2026-10-31 16:28:25,421 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-205
+2026-10-31 16:28:25,421 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-287
+2026-10-31 16:28:25,421 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-252
+2026-10-31 16:28:25,421 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-252
+2026-10-31 16:28:25,421 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-288
+2026-10-31 16:28:25,421 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-288
+2026-10-31 16:28:25,421 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-173
+2026-10-31 16:28:25,421 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-195
+2026-10-31 16:28:25,421 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-173
+2026-10-31 16:28:25,421 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-195
+2026-10-31 16:28:25,421 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-291
+2026-10-31 16:28:25,421 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-291
+2026-10-31 16:28:25,421 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-239
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-239
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-283
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-283
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-186
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-219
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-156
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-186
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-219
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-326
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-244
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-156
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-326
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-286
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-339
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-201
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-286
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-244
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-339
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-201
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-247
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-249
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-315
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-247
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-200
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-341
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-200
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-341
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-209
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-315
+2026-10-31 16:28:25,423 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-209
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-180
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-249
+2026-10-31 16:28:25,423 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-180
+2026-10-31 16:28:25,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-343
+2026-10-31 16:28:25,423 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-343
+2026-10-31 16:28:25,423 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-147
+2026-10-31 16:28:25,423 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-147
+2026-10-31 16:28:25,423 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-368
+2026-10-31 16:28:25,423 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-368
+2026-10-31 16:28:25,424 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-297
+2026-10-31 16:28:25,424 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-284
+2026-10-31 16:28:25,424 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-297
+2026-10-31 16:28:25,424 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-284
+2026-10-31 16:28:25,424 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-185
+2026-10-31 16:28:25,424 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-185
+2026-10-31 16:28:25,424 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-212
+2026-10-31 16:28:25,424 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-231
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-212
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-231
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-181
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-181
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-394
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-394
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-391
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-391
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-188
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-399
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-188
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-399
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-358
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-358
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-353
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-269
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-353
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-269
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-383
+2026-10-31 16:28:25,425 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-383
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-303
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-375
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-310
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-303
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-375
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-310
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-313
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-251
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-277
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-251
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-277
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-295
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-313
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-220
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-305
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-295
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-261
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-261
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-220
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-305
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-300
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-318
+2026-10-31 16:28:25,432 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-308
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-350
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-363
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-350
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-300
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-356
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-308
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-266
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-342
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-318
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-266
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-363
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-361
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-342
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-319
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-356
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-361
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-319
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-329
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-378
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-329
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-378
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-321
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-316
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-321
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-290
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-316
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-311
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-290
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-311
+2026-10-31 16:28:25,433 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-373
+2026-10-31 16:28:25,434 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-381
+2026-10-31 16:28:25,434 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-373
+2026-10-31 16:28:25,434 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-381
+2026-10-31 16:28:25,434 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-256
+2026-10-31 16:28:25,434 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-259
+2026-10-31 16:28:25,434 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-256
+2026-10-31 16:28:25,434 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-259
+2026-10-31 16:28:25,434 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-370
+2026-10-31 16:28:25,434 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-370
+2026-10-31 16:28:25,434 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-337
+2026-10-31 16:28:25,434 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-397
+2026-10-31 16:28:25,434 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-337
+2026-10-31 16:28:25,434 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-397
+2026-10-31 16:28:25,434 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-262
+2026-10-31 16:28:25,434 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-262
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-364
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-364
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-264
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-264
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-272
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-324
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-327
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-324
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-272
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-327
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-325
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-298
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-330
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-335
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-325
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-335
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-298
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-330
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-280
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-332
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-322
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-280
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-345
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-322
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-332
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-345
+2026-10-31 16:28:25,436 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-386
+2026-10-31 16:28:25,437 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-360
+2026-10-31 16:28:25,437 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-386
+2026-10-31 16:28:25,437 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-360
+2026-10-31 16:28:25,437 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-340
+2026-10-31 16:28:25,437 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-285
+2026-10-31 16:28:25,437 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-398
+2026-10-31 16:28:25,437 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-340
+2026-10-31 16:28:25,437 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-367
+2026-10-31 16:28:25,437 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-285
+2026-10-31 16:28:25,437 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-367
+2026-10-31 16:28:25,437 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-400
+2026-10-31 16:28:25,437 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-400
+2026-10-31 16:28:25,437 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-398
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-354
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-271
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-346
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-354
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-271
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-294
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-294
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-346
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-344
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-344
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-357
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-390
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-357
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-390
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-388
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-385
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-366
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-388
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-385
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-366
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-396
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-396
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-289
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-289
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-377
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-377
+2026-10-31 16:28:25,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-369
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-369
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-312
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-312
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-307
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-320
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-372
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-320
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-307
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-372
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-317
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-317
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-336
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-336
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-349
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-331
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-349
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-323
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-331
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-380
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-323
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-328
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-380
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-352
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-328
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-352
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-393
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-379
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-347
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-379
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-304
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-365
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-347
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-365
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-351
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-292
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-382
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-304
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-292
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-393
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-382
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-302
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-351
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-302
+2026-10-31 16:28:25,443 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-355
+2026-10-31 16:28:25,444 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-296
+2026-10-31 16:28:25,444 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-355
+2026-10-31 16:28:25,444 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-371
+2026-10-31 16:28:25,444 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-296
+2026-10-31 16:28:25,444 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-371
+2026-10-31 16:28:25,444 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-374
+2026-10-31 16:28:25,444 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-374
+2026-10-31 16:28:25,444 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-395
+2026-10-31 16:28:25,444 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-395
+2026-10-31 16:28:25,444 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-309
+2026-10-31 16:28:25,444 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-309
+2026-10-31 16:28:25,444 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-376
+2026-10-31 16:28:25,444 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-376
+2026-10-31 16:28:25,444 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-389
+2026-10-31 16:28:25,444 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-389
+2026-10-31 16:28:25,447 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-334
+2026-10-31 16:28:25,447 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-334
+2026-10-31 16:28:25,447 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-384
+2026-10-31 16:28:25,447 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-384
+2026-10-31 16:28:25,454 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-392
+2026-10-31 16:28:25,454 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-392
+2026-10-31 16:28:25,454 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 阶梯加压：商品列表 1-387
+2026-10-31 16:28:25,454 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯加压：商品列表 1-387
+2026-10-31 16:28:25,454 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-10-31 16:28:25,457 INFO o.a.j.r.Summariser: summary =  61873 in 00:00:08 = 7584.3/s Avg:    35 Min:    30 Max:    62 Err:     0 (0.00%)

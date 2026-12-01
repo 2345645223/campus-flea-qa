@@ -1,0 +1,97 @@
+<view class="page">
+  <view class="header">
+    <view class="avatar">{{user ? user.avatar : '🙂'}}</view>
+    <view class="info">
+      <text class="name">{{user ? user.name : '未登录'}}</text>
+      <text class="sub">{{user ? user.college + ' · ' + user.campus : '登录后可发布、收藏和管理闲置'}}</text>
+    </view>
+    <view class="login-btn" wx:if="{{!user}}" bindtap="login">登录</view>
+    <view class="logout-btn" wx:else bindtap="logout">退出</view>
+  </view>
+
+  <view class="stats">
+    <view class="stat">
+      <text class="stat-num">{{stats.published}}</text>
+      <text class="stat-label">我发布的</text>
+    </view>
+    <view class="stat">
+      <text class="stat-num">{{stats.favorites}}</text>
+      <text class="stat-label">我收藏的</text>
+    </view>
+    <view class="stat">
+      <text class="stat-num">{{stats.views}}</text>
+      <text class="stat-label">被浏览</text>
+    </view>
+  </view>
+
+  <view class="tabs">
+    <view class="tab {{tab === 'publish' ? 'active' : ''}}" data-tab="publish" bindtap="onTabTap">我发布的</view>
+    <view class="tab {{tab === 'fav' ? 'active' : ''}}" data-tab="fav" bindtap="onTabTap">我收藏的</view>
+  </view>
+
+  <block wx:if="{{!user}}">
+    <view class="empty">
+      <text class="empty-icon">🔒</text>
+      <text class="empty-text">登录后即可查看发布与收藏记录</text>
+      <text class="empty-btn" bindtap="login">立即登录</text>
+    </view>
+  </block>
+
+  <block wx:elif="{{tab === 'publish'}}">
+    <view class="list">
+      <view class="item" wx:for="{{myItems}}" wx:key="id" data-id="{{item.id}}" bindtap="goDetail">
+        <view class="thumb" style="background:{{item.bg}}">{{item.emoji}}</view>
+        <view class="item-main">
+          <text class="item-title">{{item.title}}</text>
+          <view class="item-meta">
+            <text class="item-price">¥{{item.priceText}}</text>
+            <text class="item-status {{item.status === 'off' ? 'off' : ''}}">{{item.status === 'off' ? '已下架' : '在售'}}</text>
+          </view>
+        </view>
+        <view class="item-actions">
+          <text class="action" wx:if="{{item.status === 'on'}}" data-id="{{item.id}}" catchtap="offShelf">下架</text>
+          <text class="action danger" data-id="{{item.id}}" catchtap="removeItem">删除</text>
+        </view>
+      </view>
+    </view>
+    <view class="empty" wx:if="{{!loading && myItems.length === 0}}">
+      <text class="empty-icon">📦</text>
+      <text class="empty-text">还没有发布过闲置</text>
+      <text class="empty-btn" bindtap="goPublish">去发布</text>
+    </view>
+  </block>
+
+  <block wx:else>
+    <view class="list">
+      <view class="item" wx:for="{{favItems}}" wx:key="id" data-id="{{item.id}}" bindtap="goDetail">
+        <view class="thumb" style="background:{{item.bg}}">{{item.emoji}}</view>
+        <view class="item-main">
+          <text class="item-title">{{item.title}}</text>
+          <view class="item-meta">
+            <text class="item-price">¥{{item.priceText}}</text>
+            <text class="item-time">{{item.timeText}}</text>
+          </view>
+        </view>
+        <view class="item-actions">
+          <text class="action" data-id="{{item.id}}" catchtap="unfavorite">取消收藏</text>
+        </view>
+      </view>
+    </view>
+    <view class="empty" wx:if="{{!loading && favItems.length === 0}}">
+      <text class="empty-icon">☆</text>
+      <text class="empty-text">还没有收藏任何商品</text>
+      <text class="empty-btn" bindtap="goHome">去逛逛</text>
+    </view>
+  </block>
+
+  <view class="cell-group">
+    <view class="cell" bindtap="clearCache">
+      <text class="cell-text">清除缓存并恢复演示数据</text>
+      <text class="arrow">›</text>
+    </view>
+    <view class="cell" bindtap="about">
+      <text class="cell-text">关于校园淘</text>
+      <text class="cell-value">v1.0.0</text>
+    </view>
+  </view>
+</view>

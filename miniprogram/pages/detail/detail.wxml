@@ -1,0 +1,81 @@
+<view class="page" wx:if="{{item}}">
+  <view class="cover" style="background:{{item.bg}}" bindtap="previewCover">
+    <image wx:if="{{item.images.length}}" class="cover-img" src="{{item.images[0]}}" mode="aspectFill"></image>
+    <text wx:else class="cover-emoji">{{item.emoji}}</text>
+  </view>
+
+  <view class="panel main">
+    <view class="price-line">
+      <text class="price">¥{{item.priceText}}</text>
+      <text class="origin" wx:if="{{item.originalPrice > 0}}">原价 ¥{{item.originalPriceText}}</text>
+      <text class="off-tag" wx:if="{{item.status === 'off'}}">已下架</text>
+    </view>
+    <text class="title">{{item.title}}</text>
+    <view class="tag-row">
+      <text class="tag">{{item.condition}}</text>
+      <text class="tag">{{categoryName}}</text>
+      <text class="tag">{{item.place}}</text>
+    </view>
+    <text class="desc">{{item.desc || '卖家很懒，没有填写商品描述'}}</text>
+    <view class="meta-row">
+      <text>{{item.views}} 次浏览</text>
+      <text>{{item.dateText}} 发布</text>
+    </view>
+  </view>
+
+  <view class="panel seller">
+    <view class="avatar">{{item.seller.avatar}}</view>
+    <view class="seller-info">
+      <text class="seller-name">{{item.seller.name}}</text>
+      <text class="seller-college">{{item.seller.college}} · {{item.campus}}</text>
+    </view>
+    <text class="seller-tag">校内面交</text>
+  </view>
+
+  <view class="notice">交易提示：优先选择教学楼、食堂等公共区域面交，先验货再付款。</view>
+
+  <view class="bar safe-bottom">
+    <view class="bar-action" bindtap="toggleFav">
+      <text class="bar-icon {{isFav ? 'star-on' : ''}}">{{isFav ? '★' : '☆'}}</text>
+      <text class="bar-text">{{isFav ? '已收藏' : '收藏'}}</text>
+    </view>
+    <button class="bar-btn" open-type="share">分享</button>
+    <view class="bar-main" hover-class="bar-main-hover" hover-stay-time="80" bindtap="contact">联系卖家</view>
+  </view>
+
+  <!-- 联系卖家弹层：自绘，避免 showModal 参数限制导致的静默失败 -->
+  <view class="mask" wx:if="{{showContact}}" bindtap="closeContact">
+    <view class="sheet" catchtap="noop">
+      <view class="sheet-head">
+        <text class="sheet-title">联系卖家</text>
+        <text class="sheet-close" catchtap="closeContact">✕</text>
+      </view>
+      <view class="sheet-row">
+        <text class="sheet-label">卖家</text>
+        <text class="sheet-value">{{contactName}}</text>
+      </view>
+      <view class="sheet-row">
+        <text class="sheet-label">微信号</text>
+        <text class="sheet-value highlight">{{contactWechat}}</text>
+      </view>
+      <view class="sheet-row">
+        <text class="sheet-label">面交点</text>
+        <text class="sheet-value">{{contactPlace}}</text>
+      </view>
+      <text class="sheet-tip">复制微信号后到微信添加好友；建议在教学楼、食堂等公共区域面交。</text>
+      <view class="sheet-btn" hover-class="sheet-btn-hover" bindtap="copyWechat">复制微信号</view>
+      <view class="sheet-cancel" bindtap="closeContact">关闭</view>
+    </view>
+  </view>
+</view>
+
+<view class="page" wx:elif="{{notFound}}">
+  <view class="empty">
+    <text class="empty-icon">📦</text>
+    <text class="empty-text">商品不存在或已被卖家下架</text>
+    <text class="empty-text">看看其他同学在卖什么吧</text>
+  </view>
+  <view class="btn-primary back-btn" bindtap="backHome">回到首页</view>
+</view>
+
+<view class="loading-block" wx:else>正在加载…</view>

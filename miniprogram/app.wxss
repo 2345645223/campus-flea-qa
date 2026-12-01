@@ -1,0 +1,92 @@
+page {
+  --brand: #2e7d5b;
+  --brand-dark: #24634a;
+  --brand-light: #e8f3ec;
+  --text: #1f2329;
+  --text-sub: #6b7280;
+  --text-light: #9aa1ab;
+  --line: #eceef0;
+  --danger: #e05a4f;
+  background: #f4f6f5;
+  color: var(--text);
+  font-size: 28rpx;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+view,
+text,
+input,
+textarea,
+button {
+  box-sizing: border-box;
+}
+
+.page {
+  min-height: 100vh;
+  padding-bottom: 40rpx;
+}
+
+/* 通用按钮 */
+.btn-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 88rpx;
+  border-radius: 44rpx;
+  background: var(--brand);
+  color: #fff;
+  font-size: 32rpx;
+  font-weight: 500;
+  letter-spacing: 1rpx;
+}
+
+.btn-primary.disabled {
+  background: #b9cdc2;
+}
+
+.btn-ghost {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 88rpx;
+  border-radius: 44rpx;
+  background: #fff;
+  color: var(--text-sub);
+  font-size: 30rpx;
+  border: 1rpx solid var(--line);
+}
+
+/* 空状态 */
+.empty {
+  padding: 140rpx 60rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.empty-icon {
+  font-size: 96rpx;
+  line-height: 1.4;
+}
+
+.empty-text {
+  margin-top: 24rpx;
+  color: var(--text-light);
+  font-size: 26rpx;
+  text-align: center;
+  line-height: 1.7;
+}
+
+.empty-btn {
+  margin-top: 32rpx;
+  padding: 14rpx 44rpx;
+  border-radius: 32rpx;
+  border: 1rpx solid var(--brand);
+  color: var(--brand);
+  font-size: 26rpx;
+}
+
+.safe-bottom {
+  padding-bottom: calc(20rpx + env(safe-area-inset-bottom));
+}
